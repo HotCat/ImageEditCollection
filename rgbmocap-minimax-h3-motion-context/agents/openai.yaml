@@ -1,0 +1,4 @@
+interface:
+  display_name: "RGBMoCap to MiniMax H3 Motion"
+  short_description: "Retarget dance motion and render H3 segments"
+  default_prompt: "Use $rgbmocap-minimax-h3-motion-context to transfer this RGBMoCap dance performance into a MiniMax H3 video using my character sheet and background."
